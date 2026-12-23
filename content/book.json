@@ -1,0 +1,304 @@
+{
+  "fr": {
+    "home": {
+      "title": "ORQ SOLUTIONS | Solutions technologiques B2B",
+      "description": "Des solutions numériques adaptées aux enjeux métier : ingénierie, automatisation, data et IA.",
+      "sections": [
+        {
+          "title": "La technologie au service de vos enjeux métier",
+          "body": "ORQ SOLUTIONS transforme les enjeux métier en solutions numériques adaptées. Nous conjuguons ingénierie logicielle, data et intelligence artificielle lorsque leur application répond à un besoin réel.",
+          "ctas": [
+            "Parlons de votre projet",
+            "Découvrir nos expertises"
+          ]
+        },
+        {
+          "title": "Partir du problème réel",
+          "body": "Un processus freiné par des tâches répétitives, des données dispersées ou un outil qui ne suit plus vos besoins : nous partons du problème pour définir une réponse utile, adaptée à vos contraintes et conçue pour évoluer.",
+          "ctas": []
+        },
+        {
+          "title": "Des capacités complémentaires",
+          "body": "Intelligence artificielle, ingénierie logicielle, transformation digitale et data & analytics : nos domaines de travail peuvent être combinés selon le périmètre à définir.",
+          "ctas": [
+            "Explorer nos expertises"
+          ]
+        },
+        {
+          "title": "Comprendre. Cadrer. Construire.",
+          "body": "Nous proposons de clarifier le besoin, d’examiner les options et de définir une réponse adaptée avec les parties prenantes. Les modalités sont précisées pour chaque mission.",
+          "ctas": [
+            "Notre approche"
+          ]
+        },
+        {
+          "title": "Une entreprise technologique marocaine",
+          "body": "ORQ SOLUTIONS s’adresse aux organisations B2B au Maroc et porte une ambition internationale. Le développement progressif de produits SaaS fait partie de sa vision.",
+          "ctas": [
+            "À propos"
+          ]
+        },
+        {
+          "title": "Un défi à explorer ?",
+          "body": "Présentez-nous votre contexte et les questions que vous souhaitez résoudre.",
+          "ctas": [
+            "Nous contacter"
+          ]
+        }
+      ]
+    },
+    "expertise": {
+      "title": "Expertises technologiques | ORQ SOLUTIONS",
+      "description": "Découvrez nos domaines : IA, ingénierie logicielle, transformation digitale et data.",
+      "sections": [
+        {
+          "title": "Des expertises au service de vos défis",
+          "body": "Chaque défi appelle les bonnes expertises. Nous mobilisons les capacités pertinentes pour clarifier le besoin, définir un périmètre et construire une réponse adaptée à votre organisation.",
+          "ctas": [
+            "Discuter de votre besoin"
+          ]
+        },
+        {
+          "title": "AI Solutions",
+          "body": "Partir d’une décision, d’une tâche ou d’un flux d’information pour identifier où l’intelligence artificielle peut être pertinente. Les données, les risques et la faisabilité guident le choix de l’approche.",
+          "ctas": []
+        },
+        {
+          "title": "Software Engineering",
+          "body": "Concevoir des applications métier, outils internes et plateformes autour des utilisateurs, des processus et des contraintes techniques de votre organisation.",
+          "ctas": []
+        },
+        {
+          "title": "Digital Transformation",
+          "body": "Repérer les ruptures entre équipes et outils, puis étudier les changements et automatisations susceptibles de fluidifier les opérations.",
+          "ctas": []
+        },
+        {
+          "title": "Data & Analytics",
+          "body": "Organiser les données disponibles et les rendre plus lisibles pour aider les équipes à comprendre leur activité et éclairer leurs décisions.",
+          "ctas": []
+        },
+        {
+          "title": "Des besoins, pas des solutions toutes faites",
+          "body": "Centraliser des informations, limiter des ressaisies ou améliorer la visibilité sur une activité : ces exemples sont des pistes de réflexion, pas des projets réalisés ni des offres standard.",
+          "ctas": [
+            "Parlons de votre contexte"
+          ]
+        }
+      ]
+    },
+    "about": {
+      "title": "À propos | ORQ SOLUTIONS",
+      "description": "Découvrez ORQ SOLUTIONS, entreprise technologique B2B marocaine à ambition internationale.",
+      "sections": [
+        {
+          "title": "Comprendre les enjeux. Concevoir la réponse.",
+          "body": "ORQ SOLUTIONS est une entreprise technologique B2B marocaine qui s’intéresse aux défis opérationnels des organisations.",
+          "ctas": [
+            "Découvrir nos expertises"
+          ]
+        },
+        {
+          "title": "Une technologie adaptée au contexte",
+          "body": "Notre ambition est de relier les besoins métier aux possibilités technologiques pour concevoir des solutions utiles et évolutives.",
+          "ctas": []
+        },
+        {
+          "title": "Une démarche structurée",
+          "body": "Comprendre les usages et contraintes ; cadrer les priorités et les options ; concevoir une réponse adaptée ; préparer sa mise en service et son évolution selon les engagements convenus.",
+          "ctas": []
+        },
+        {
+          "title": "Construire dans la durée",
+          "body": "Notre stratégie associe prestations technologiques et développement progressif de produits SaaS propriétaires. Aucun produit n’est présenté comme disponible sur ce site.",
+          "ctas": []
+        },
+        {
+          "title": "Échangeons",
+          "body": "Vous souhaitez explorer une problématique avec nous ?",
+          "ctas": [
+            "Nous contacter"
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact | ORQ SOLUTIONS",
+      "description": "Parlez de votre projet à ORQ SOLUTIONS ou contactez-nous directement par email.",
+      "sections": [
+        {
+          "title": "Parlons de votre projet",
+          "body": "Décrivez votre contexte et votre besoin afin de préparer un premier échange.",
+          "ctas": [
+            "Envoyer la demande"
+          ]
+        },
+        {
+          "title": "Vous préférez écrire directement ?",
+          "body": "Contactez-nous à office@orqsolutions.com. Évitez d’envoyer des informations sensibles ou confidentielles dans votre premier message.",
+          "ctas": [
+            "Écrire à office@orqsolutions.com"
+          ]
+        },
+        {
+          "title": "Vos données",
+          "body": "Les informations transmises servent à examiner et traiter votre demande. Consultez notre politique de confidentialité pour connaître les modalités applicables.",
+          "ctas": [
+            "Politique de confidentialité"
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "home": {
+      "title": "ORQ SOLUTIONS | B2B Technology Solutions",
+      "description": "Digital solutions shaped around business needs: engineering, automation, data and AI.",
+      "sections": [
+        {
+          "title": "Technology for your business challenges",
+          "body": "ORQ SOLUTIONS turns business challenges into tailored digital solutions. We bring together software engineering, data and artificial intelligence when their application answers a real need.",
+          "ctas": [
+            "Discuss your project",
+            "Explore our expertise"
+          ]
+        },
+        {
+          "title": "Start with the real problem",
+          "body": "Repetitive work, scattered data or tools that no longer meet your needs: we start with the problem to define a useful response, suited to your constraints and designed to evolve.",
+          "ctas": []
+        },
+        {
+          "title": "Complementary capabilities",
+          "body": "Artificial intelligence, software engineering, digital transformation and data & analytics can be combined according to the scope to be defined.",
+          "ctas": [
+            "Explore our expertise"
+          ]
+        },
+        {
+          "title": "Understand. Define. Build.",
+          "body": "We propose to clarify the need, examine options and define an appropriate response with stakeholders. Each engagement has its own agreed terms.",
+          "ctas": [
+            "Our approach"
+          ]
+        },
+        {
+          "title": "A Moroccan technology company",
+          "body": "ORQ SOLUTIONS serves B2B organisations in Morocco and has international ambitions. The progressive development of SaaS products is part of its vision.",
+          "ctas": [
+            "About us"
+          ]
+        },
+        {
+          "title": "A challenge to explore?",
+          "body": "Tell us about your context and the questions you want to address.",
+          "ctas": [
+            "Contact us"
+          ]
+        }
+      ]
+    },
+    "expertise": {
+      "title": "Technology Expertise | ORQ SOLUTIONS",
+      "description": "Explore our capabilities in AI, software engineering, digital transformation and data.",
+      "sections": [
+        {
+          "title": "Expertise for your challenges",
+          "body": "Every challenge calls for the right expertise. We bring relevant capabilities together to clarify the need, define the scope and build a response suited to your organisation.",
+          "ctas": [
+            "Discuss your needs"
+          ]
+        },
+        {
+          "title": "AI Solutions",
+          "body": "Start with a decision, task or information flow to identify where artificial intelligence may be relevant. Data, risks and feasibility guide the choice of approach.",
+          "ctas": []
+        },
+        {
+          "title": "Software Engineering",
+          "body": "Design business applications, internal tools and platforms around your users, processes and technical constraints.",
+          "ctas": []
+        },
+        {
+          "title": "Digital Transformation",
+          "body": "Identify friction between teams and tools, then explore changes and automation that can make operations flow more effectively.",
+          "ctas": []
+        },
+        {
+          "title": "Data & Analytics",
+          "body": "Organise available data and make it easier to understand, helping teams see their operations clearly and inform decisions.",
+          "ctas": []
+        },
+        {
+          "title": "Needs first, not off-the-shelf answers",
+          "body": "Bringing information together, reducing duplicate entry or improving visibility into an activity are examples to explore, not completed projects or standard offers.",
+          "ctas": [
+            "Discuss your context"
+          ]
+        }
+      ]
+    },
+    "about": {
+      "title": "About | ORQ SOLUTIONS",
+      "description": "Meet ORQ SOLUTIONS, a Moroccan B2B technology company with international ambitions.",
+      "sections": [
+        {
+          "title": "Understand the challenge. Design the response.",
+          "body": "ORQ SOLUTIONS is a Moroccan B2B technology company focused on organisations’ operational challenges.",
+          "ctas": [
+            "Explore our expertise"
+          ]
+        },
+        {
+          "title": "Technology suited to the context",
+          "body": "Our ambition is to connect business needs with technological possibilities to design useful, adaptable solutions.",
+          "ctas": []
+        },
+        {
+          "title": "A structured approach",
+          "body": "Understand users and constraints; define priorities and options; design an appropriate response; prepare deployment and evolution according to the agreed commitments.",
+          "ctas": []
+        },
+        {
+          "title": "Building for the long term",
+          "body": "Our strategy combines technology services with the progressive development of proprietary SaaS products. No product is presented as available on this site.",
+          "ctas": []
+        },
+        {
+          "title": "Let’s talk",
+          "body": "Would you like to explore a challenge with us?",
+          "ctas": [
+            "Contact us"
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact | ORQ SOLUTIONS",
+      "description": "Tell ORQ SOLUTIONS about your project or contact us directly by email.",
+      "sections": [
+        {
+          "title": "Let’s discuss your project",
+          "body": "Tell us about your context and needs so we can prepare an initial conversation.",
+          "ctas": [
+            "Send enquiry"
+          ]
+        },
+        {
+          "title": "Prefer to email us directly?",
+          "body": "Contact us at office@orqsolutions.com. Please avoid sharing sensitive or confidential information in your first message.",
+          "ctas": [
+            "Email office@orqsolutions.com"
+          ]
+        },
+        {
+          "title": "Your data",
+          "body": "The information you provide is used to review and respond to your enquiry. See our privacy policy for the applicable details.",
+          "ctas": [
+            "Privacy policy"
+          ]
+        }
+      ]
+    }
+  }
+}
